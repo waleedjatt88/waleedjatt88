@@ -71,7 +71,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=waleedjatt88&show_icons=true&theme=tokyonight&count_private=true&border_radius=10&cache_seconds=86400" width="48%" alt="Waleed's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-languages/?username=waleedjatt88&layout=compact&theme=tokyonight&hide=html,css&border_radius=10&cache_seconds=86400" width="48%" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleedjatt88&layout=compact&theme=tokyonight&hide=html,css&border_radius=10&cache_seconds=86400" width="48%" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -79,11 +79,12 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=waleedjatt88&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8&margin-h=8" width="97%" alt="GitHub trophies" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=waleedjatt88&theme=tokyonight" width="48%" alt="Profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=waleedjatt88&theme=tokyonight&utcOffset=5" width="48%" alt="Most productive time" />
 </p>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=waleedjatt88&theme=tokyo-night&hide_border=true&area=true" width="97%" alt="Contribution activity graph" />
+  <img src="https://ghchart.rshah.org/7aa2f7/waleedjatt88" width="97%" alt="Contribution chart" />
 </div>
 
 <br />
