@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" width="440" height="420">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b4261"/>
+      <stop offset="1" stop-color="#1f2335"/>
+    </linearGradient>
+    <linearGradient id="metal2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#343a55"/>
+      <stop offset="1" stop-color="#1a1b27"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g fill="#7aa2f7" opacity="0.55">
+    <circle cx="52" cy="70" r="3"/>
+    <circle cx="392" cy="96" r="3"/>
+    <circle cx="36" cy="220" r="2.5"/>
+    <circle cx="404" cy="250" r="2.5"/>
+    <circle cx="70" cy="330" r="3"/>
+    <circle cx="378" cy="340" r="3"/>
+  </g>
+  <g stroke="#2ac3de" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <path d="M52 120h14M59 113v14"/>
+    <path d="M388 150h14M395 143v14"/>
+    <path d="M70 300h12M76 294v12"/>
+  </g>
+  <line x1="220" y1="52" x2="220" y2="86" stroke="#7aa2f7" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="220" cy="44" r="11" fill="#2ac3de" filter="url(#glow)"/>
+  <line x1="142" y1="268" x2="98" y2="196" stroke="#3b4261" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="94" cy="186" r="19" fill="#3b4261" stroke="#7aa2f7" stroke-width="2"/>
+  <g stroke="#c0caf5" stroke-width="7" stroke-linecap="round">
+    <line x1="82" y1="172" x2="74" y2="152"/>
+    <line x1="94" y1="168" x2="92" y2="146"/>
+    <line x1="106" y1="172" x2="112" y2="152"/>
+  </g>
+  <line x1="300" y1="268" x2="326" y2="332" stroke="#3b4261" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="328" cy="342" r="17" fill="#3b4261" stroke="#7aa2f7" stroke-width="2"/>
+  <line x1="182" y1="352" x2="182" y2="384" stroke="#3b4261" stroke-width="22" stroke-linecap="round"/>
+  <line x1="258" y1="352" x2="258" y2="384" stroke="#3b4261" stroke-width="22" stroke-linecap="round"/>
+  <rect x="160" y="382" width="46" height="16" rx="8" fill="#2a2e45" stroke="#7aa2f7" stroke-width="1.5"/>
+  <rect x="236" y="382" width="46" height="16" rx="8" fill="#2a2e45" stroke="#7aa2f7" stroke-width="1.5"/>
+  <rect x="132" y="242" width="176" height="118" rx="26" fill="url(#metal2)" stroke="#7aa2f7" stroke-width="2"/>
+  <rect x="172" y="262" width="96" height="48" rx="10" fill="#0d1117" stroke="#bb9af7" stroke-width="2"/>
+  <text x="220" y="293" text-anchor="middle" font-family="monospace" font-size="22" font-weight="bold" fill="#7dcfff">&gt;_</text>
+  <path d="M148 330h28l8-8h14" fill="none" stroke="#2ac3de" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M292 330h-28l-8-8h-14" fill="none" stroke="#bb9af7" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="148" cy="330" r="3.5" fill="#2ac3de"/>
+  <circle cx="292" cy="330" r="3.5" fill="#bb9af7"/>
+  <rect x="200" y="222" width="40" height="24" rx="8" fill="#2a2e45" stroke="#7aa2f7" stroke-width="1.5"/>
+  <rect x="118" y="86" width="204" height="142" rx="38" fill="url(#metal)" stroke="#7aa2f7" stroke-width="2.5"/>
+  <rect x="138" y="106" width="164" height="102" rx="24" fill="#0d1117"/>
+  <circle cx="182" cy="146" r="12" fill="#7dcfff" filter="url(#glow)"/>
+  <circle cx="258" cy="146" r="12" fill="#7dcfff" filter="url(#glow)"/>
+  <circle cx="186" cy="142" r="4" fill="#ffffff" opacity="0.9"/>
+  <circle cx="262" cy="142" r="4" fill="#ffffff" opacity="0.9"/>
+  <path d="M196 176 Q220 192 244 176" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M118 150 Q118 66 220 66 Q322 66 322 150" fill="none" stroke="#3b4261" stroke-width="12" stroke-linecap="round"/>
+  <rect x="102" y="132" width="26" height="52" rx="12" fill="#2a2e45" stroke="#7aa2f7" stroke-width="2"/>
+  <rect x="312" y="132" width="26" height="52" rx="12" fill="#2a2e45" stroke="#7aa2f7" stroke-width="2"/>
+  <circle cx="115" cy="158" r="6" fill="#2ac3de" filter="url(#glow)"/>
+  <circle cx="325" cy="158" r="6" fill="#2ac3de" filter="url(#glow)"/>
+</svg>
