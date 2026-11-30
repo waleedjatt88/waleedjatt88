@@ -35,11 +35,36 @@
 
 <br />
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,nodejs,express,mongodb,postgres,redis,docker,git,postman&theme=dark" alt="My tech stack" />
-</p>
+<h3>Frontend</h3>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+<h3>Backend</h3>
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-0055DA?style=for-the-badge&logo=fastapi&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+
+<h3>Databases & Storage</h3>
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+<h3>Tooling & DevOps</h3>
+
+![Third Party APIs](https://img.shields.io/badge/3rd_Party_Integrations-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 <br />
 
@@ -52,22 +77,9 @@
   <img src="https://streak-stats.demolab.com/?user=waleedjatt88&theme=tokyonight&border_radius=10&cache_seconds=86400" width="97%" alt="GitHub streak stats" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="assets/github-contribution-grid-snake.svg">
-</picture>
-
-<br />
-
-## 🚀 Top Projects
-
-<p align="left">
-  <a href="https://github.com/waleedjatt88/CarVilla"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=waleedjatt88&repo=CarVilla&theme=tokyonight&border_radius=10" alt="CarVilla" /></a>
-  <a href="https://github.com/waleedjatt88/Pro-Calculator"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=waleedjatt88&repo=Pro-Calculator&theme=tokyonight&border_radius=10" alt="Pro-Calculator" /></a>
-  <a href="https://github.com/waleedjatt88/Modren-Animated-Reg-Form"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=waleedjatt88&repo=Modren-Animated-Reg-Form&theme=tokyonight&border_radius=10" alt="Modren-Animated-Reg-Form" /></a>
-  <a href="https://github.com/waleedjatt88/waleediftikhar.me"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=waleedjatt88&repo=waleediftikhar.me&theme=tokyonight&border_radius=10" alt="waleediftikhar.me" /></a>
-</p>
+<div align="center">
+  <img src="https://ghchart.rshah.org/waleedjatt88" width="97%" alt="Contribution chart" />
+</div>
 
 <br />
 
