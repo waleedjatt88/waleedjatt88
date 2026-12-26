@@ -70,18 +70,28 @@
 
 ## 📈 GitHub Stats & Activity
 
-| <a href="https://github.com/waleedjatt88"><img align="center" src="https://github-readme-stats.vercel.app/api?username=waleedjatt88&show_icons=true&theme=tokyonight&count_private=true&border_radius=10&cache_seconds=86400" alt="Waleed's GitHub stats" /></a> | <a href="https://github.com/waleedjatt88"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleedjatt88&layout=compact&theme=tokyonight&hide=html,css&border_radius=10&cache_seconds=86400" alt="Top languages" /></a> |
-| ------------- | ------------- |
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=waleedjatt88&theme=tokyonight&border_radius=10&cache_seconds=86400" width="97%" alt="GitHub streak stats" />
-</p>
-
 <div align="center">
-  <img src="https://ghchart.rshah.org/waleedjatt88" width="97%" alt="Contribution chart" />
-</div>
 
-<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0e7490,100:22d3ee&height=6&section=header" width="100%" alt="" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=waleedjatt88&theme=tokyonight" width="100%" alt="Waleed's GitHub profile details and contribution activity" />
+
+<br/>
+
+<img height="210" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=waleedjatt88&theme=tokyonight" alt="Most commit language" />
+<img height="210" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=waleedjatt88&theme=tokyonight" alt="Repos per language" />
+
+<br/>
+
+<img src="./assets/github-stats.svg" width="100%" alt="Waleed's GitHub stats" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=waleedjatt88&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=22D3EE&dates=94A3B8" width="100%" alt="Waleed's GitHub streak" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22d3ee,50:0e7490,100:020617&height=6&section=footer" width="100%" alt="" />
+
+</div>
 
 ## 🤖 Say Hi
 
